@@ -1,0 +1,6 @@
+{
+  "name": "Bestie Birthday Memory Scrapbook",
+  "description": "A beautiful, interactive birthday memory scrapbook and live friendship timer, custom-styled to celebrate and organize your best memories together since 2021.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
